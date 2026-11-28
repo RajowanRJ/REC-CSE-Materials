@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <div class="img">
+    <img src="BG-2.jpg" alt="">
+  </div>
+  <div class="main">
+    <div class="header">
+      <h1>Registration Form</h1>
+      <br>
+      <hr>
+    </div>
+
+    <br>
+    <div class="name">
+      <label>Name:</label>
+      <input type="text" placeholder="User Name"><br>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="usermail" required placeholder="Email">
+      <br>
+      <label for="pass">Password:</label>
+      <input type="password" name="password" id="pass" placeholder="password">
+      <br>
+      <label for="phn">Phone:</label>
+      <br>
+      <select name="code">
+        <option value="+880">+880</option>
+        <option value="+990">+990</option>
+        <option value="+110">+110</option>
+        <option value="+220">+220</option>
+      </select>
+      <input type="number" id="phn" placeholder="12345678">
+      <br>
+      <label for="country">Country</label>
+      <input list="con">
+      <datalist id="con">
+        <option value="bangladesh"></option>
+        <option value="india"></option>
+        <option value="pakistan"></option>
+      </datalist>
+      <br>
+      <input type="radio" name="gender" id="gmd1">
+      <label for="gmd1">Male</label>
+      <input type="radio" name="gender" id="gmd2">
+      <label for="gmd2">Female</label>
+      <br>
+      <label for="data">Date of Birth:</label>
+      <input type="date" id="date" name="dob">
+      <br>
+      <label for="time">Time:</label>
+      <input type="time" name="tm">
+      <br>
+      <label for="colors">Colors:</label>
+      <input type="color" name="col" id="colors">
+      <br>
+      <label for="file">choose your photo:</label>
+      <input type="file" name="fl" id="file">
+      <br>
+      <input type="checkbox" id="vehicle1">
+      <label for="vehicle1">I have a bike</label>
+      <input type="checkbox" id="vehicle2">
+      <label for="vehicle2">I have a cycle</label>
+      <br>
+      <textarea name="comment" id="" cols="30" rows="2">comment here</textarea>
+      <br>
+      <input type="submit" value="send">
+      <input type="reset" value="reset">
+    </div>
+  </div>
+</body>
+
+</html>

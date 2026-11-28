@@ -1,0 +1,28 @@
+.img{
+  position:relative;
+}
+.front-show{
+  position: absolute;
+  top: 10px;
+  left: 50px;
+}
+.last-edit{
+  color: aliceblue;
+  font-size: 40px;
+}
+.position{
+  text-align: center;
+  font-size: 50px;
+  color: rgb(255, 119, 119);
+} 
+.button {
+  background-color: #6863ff; /* Green */
+  border: none;
+  color: white;
+  padding: 6px 8px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  border-radius: 12px;
+}

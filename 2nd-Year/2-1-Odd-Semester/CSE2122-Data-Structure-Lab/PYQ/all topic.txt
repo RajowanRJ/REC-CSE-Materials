@@ -1,0 +1,20 @@
+1. Time complixity
+2. space complexity
+3. linear search
+4. Binary Search
+5. selection search
+6. Bubble sort
+7. insertion sort
+8. stack
+9. Queue
+10.link list
+11.
+12.
+13.
+14.
+15.
+16.
+17.
+18.
+19.
+20.

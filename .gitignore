@@ -1,0 +1,47 @@
+vendor/
+node_modules/
+.env
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.webm
+*.zip
+*.rar
+*.7z
+*.tar.gz
+*.exe
+*.o
+*.obj
+*.class
+*.dll
+*.sdb
+*.wdb
+isim/
+xst/
+_xmsgs/
+iseconfig/
+ipcore_dir/
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+*.log
+/1st-Year/1-2-Even-Semester/PHY1211-Basic-Electricity-and-Electrical-Circuits/Books/Physics-For-Engineers-part-2-Gias-Uddin-.pdf
+/2nd-Year/2-1-Odd-Semester/CSE2131-Discrete-Mathematics/RU-Materials/RU mine DM.pdf
+/2nd-Year/2-1-Odd-Semester/STAT2111-Theory-of-Statistics/Notes/Stat/SH/SH/parametric test books/Hypothesis test.pdf
+/2nd-Year/2-1-Odd-Semester/STAT2111-Theory-of-Statistics/Notes/toaz.info-business-statistics-by-s-p-gupta-pr_d7ef695e60d26e9a4c15978a78499948.pdf
+/3rd-Year/3-2-Even-Semester/CSE3252-Computer-Networks-Lab/Notes/Computer Network - Playlist/01-Making Ethernet Cable CAT 6  Computer Networks.ts
+/3rd-Year/3-2-Even-Semester/CSE3252-Computer-Networks-Lab/Notes/Computer Network - Playlist/05-Switch Hub Sumulation Cisco Packet Tracer  Computer Networks.ts
+/3rd-Year/3-2-Even-Semester/CSE3252-Computer-Networks-Lab/Notes/Computer Network - Playlist/07-Static Routing Using Multiple Routers  Cisco Packet Tracer Tutorial.ts
+/3rd-Year/3-2-Even-Semester/CSE3252-Computer-Networks-Lab/Notes/Computer Network - Playlist/08-Inter-VLAN Routing  Cisco Router-on-a-Stick Configuration Tutorial.ts
+/3rd-Year/3-2-Even-Semester/CSE3252-Computer-Networks-Lab/Notes/PenDrive Toolkit - Computer Networks/CiscoPacketTracer_901_win_64bit.exe
+/3rd-Year/3-2-Even-Semester/CSE3252-Computer-Networks-Lab/Notes/PenDrive Toolkit - Computer Networks/Java/Apache-NetBeans-18-bin-windows-x64.exe
+/3rd-Year/3-2-Even-Semester/CSE3252-Computer-Networks-Lab/Notes/PenDrive Toolkit - Computer Networks/Java/jdk-20_windows-x64_bin.exe
+/4th-Year/4-1-Odd-Semester/CSE-Fourth-Year-First-Semester-main.zip
+/4th-Year/4-1-Odd-Semester/CSE4141-Microprocessor-Interfacing-and-Microcontrollers/Notes/Computer Peripherals and Interfacing.zip
+
+# Not published yet
+/3rd-Year/3-2-Even-Semester/
+/4th-Year/4-1-Odd-Semester/
